@@ -1,0 +1,1 @@
+Correo, Mensajería Electrónica,Sistemas de Calendario, Agenda: son sistemas colaborativos ya que facilitan que un grupo de personas trabaje dentro del mismo sistema o aplicación, sin importar dónde se encuentren.
